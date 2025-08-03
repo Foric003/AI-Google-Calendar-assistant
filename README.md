@@ -1,2 +1,2 @@
 # AI-Google-Calendar-assistant
-AI Google Calendar assistant working through Telegram. Help to automate of creating events 
+An intelligent Google Calendar assistant that works through Telegram, streamlining and automating event creation.
